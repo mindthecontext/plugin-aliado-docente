@@ -3,10 +3,11 @@ tipo: pack-de-puerta
 puerta: adaptar-para-la-diversidad
 estatus: CRITERIO REVISADO — generado por agente, revisado y aprobado por persona
 revisado_por: Ernesto Laval, 21-08-2026
+corregido_con_articulado: claude-opus-5-5, 08-12-2026 (ALI-42) — las líneas con [art. …]; revisado por Ernesto Laval, 09-12-2026 (ALI-45)
 generado_por: claude-opus-5 (Claude Code), sesión del 21-08-2026
 corpus_leido: sha256:3b6e3460e96a85074d342df060e12d28ef760911976790110cd7e4753532076c
 fragmentos_leidos: decreto83 (10), orientaciones_diversificacion (28), cast_udl (1), eef_send_mainstream (24), manual_pie (11), ds170 (4); d67/fundamentos por lo ya leído para el pack hermano
-regla_de_uso: cada afirmación lleva punteros [→ fuente:nnnn]; antes de citar una afirmación ante una docente, verificar el fragmento apuntado. Si este pack contradice al fragmento, MANDA EL FRAGMENTO.
+regla_de_uso: cada afirmación lleva punteros [→ fuente:nnnn]; antes de citar una afirmación ante una docente, verificar el fragmento apuntado; lo que lleva [art. …] se abre con `ver_articulo`. Si este pack o un fragmento contradicen al artículo, MANDA EL ARTÍCULO.
 ---
 
 # Pack · Adaptar para la diversidad (piloto de réplica)
@@ -21,7 +22,8 @@ El orden no es estilo: es la estructura del Decreto 83 y sus orientaciones.
 
 1. **Diversificar para todos, desde el diseño.** La diversificación es obligatoria en
    parvularia y básica, y el Decreto 83 aplica a **todos** los estudiantes — no solo a quienes
-   tienen NEE. [→ div:0000, div:0002] El DUA es el marco del primer paso: planificar desde el
+   tienen NEE, según las orientaciones. [→ div:0000, div:0002] El articulado obliga a las escuelas
+   especiales y a los colegios con PIE, en parvularia y básica. [art. 3 del Decreto 83/2015] El DUA es el marco del primer paso: planificar desde el
    inicio con múltiples medios de representación, ejecución y participación, eliminando las
    barreras de la enseñanza homogénea. [→ d83:0004, d83:0005, div:0010, div:0011, cast:0000]
 2. **Adecuación individual solo cuando lo anterior no basta** para evitar que el estudiante
@@ -87,8 +89,8 @@ Nivel: evidencia internacional alta; jurisdicción no chilena — se cita con a�
 - Diagnóstico e ingreso a PIE, informes y familia → pack de `fundamentar-una-decision` §3 y
   puerta `comunicar-a-familias`. Aquí solo la regla de frontera: el perfil es un dato que la
   docente aporta; esta puerta **no diagnostica** ni sugiere condiciones. [→ pie:0007, ds170:0000]
-- Eximición prohibida; frente a la dificultad, diversificación y adecuación.
-  [→ fund67:0065, fund67:0019]
+- No se exime de una asignatura; frente a la dificultad, diversificación y adecuación.
+  [art. 5 del Decreto 67/2018; → fund67:0065, fund67:0019]
 
 ## Lo que este pack NO pudo respaldar (y no debe afirmarse citándolo)
 

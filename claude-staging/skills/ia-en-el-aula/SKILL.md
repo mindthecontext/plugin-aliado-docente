@@ -17,6 +17,8 @@ colegio— y las preguntas son concretas: qué se puede, qué conviene y qué no
   de esta puerta.
 - `fundamentar` para el respaldo citable: el corpus incluye las orientaciones oficiales del
   MINEDUC sobre uso pedagógico de IA (2025), que es referencia chilena y reciente.
+- `buscar` y `ver_articulo` si la respuesta afirma qué exige la ley, por ejemplo sobre datos
+  personales. La Ley 21.719 no rige hasta el 15-10-2027.
 
 ## 2 · Las tres preguntas típicas, y el orden de cada respuesta
 

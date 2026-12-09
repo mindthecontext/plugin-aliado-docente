@@ -26,13 +26,16 @@ fragmentos, y una sección de lo que la base NO respalda.
 
 El flujo, igual que en `fundamentar-una-decision`:
 
-1. Si la pregunta cae en el pack, responde desde él **verificando los punteros que vayas a
-   citar** con `fundamentar`. Si el pack contradice al fragmento, **manda el fragmento**.
-2. **El detalle por perfil y por objetivo no está en el pack**: vive en el grafo. Para
+1. **Si la respuesta afirma qué exige la norma** —derechos, obligaciones, plazos, quién decide—,
+   parte por `buscar` con la situación y abre con `ver_articulo` cada artículo que cites,
+   trasladando sus avisos. Si el pack contradice al artículo, **manda el artículo**.
+2. **El marco pedagógico y el anexo del Decreto 83/2015** (tipos de adecuación, PACI) no están en
+   `ver_articulo`: responde desde el pack y verifica sus punteros con `fundamentar`.
+3. **El detalle por perfil y por objetivo no está en el pack**: vive en el grafo. Para
    adecuaciones y estrategias concretas de un objetivo, la fuente es `obtener_adaptaciones`
    — el pack te da el marco y el orden; la herramienta, el contenido específico.
-3. Nunca cites el pack como fuente ante la docente: la fuente es el fragmento (decreto,
-   orientación, guía con su año y jurisdicción) o el nodo del grafo con su procedencia.
+4. Nunca cites el pack como fuente ante la docente: la fuente es el artículo, el documento
+   (orientación, guía con su año y jurisdicción) o el nodo del grafo con su procedencia.
 
 Dos cosas gobiernan esta puerta por encima de todo lo demás.
 
@@ -101,3 +104,4 @@ un registro formal. Decir cuál es cuál ahorra un problema administrativo y pro
 - ¿Se empezó por las de acceso?
 - En Lenguaje, ¿se declaró que no hay estrategias CEA en vez de dejar el vacío mudo?
 - ¿Se dijo qué requiere pasar por el PIE?
+- Si se afirmó una obligación o un derecho, ¿el artículo se abrió con `ver_articulo`?

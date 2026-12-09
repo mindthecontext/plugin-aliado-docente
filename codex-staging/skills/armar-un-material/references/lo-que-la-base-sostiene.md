@@ -84,7 +84,9 @@ y solo después por el código declarado. Lo que hay que saber al leer una respu
 | `buscar_objetivos` | nivel 100% · eje 79% (los 133 actitudinales no tienen eje) |
 | `listar_cobertura` | estructural, siempre disponible |
 | `obtener_criterio` | 8 ámbitos curados a mano, no generados |
-| `fundamentar` | 1167 fragmentos de 37 fuentes, 1984-2025 |
+| `fundamentar` | 1167 fragmentos de 37 fuentes, 1984-2025. Para respaldo pedagógico, no para el texto de una norma |
+| `buscar` | artículos de 25 normas escolares, por situación. Busca por palabras y entrega candidatos |
+| `ver_articulo` | texto y vigencia de esos artículos. No trae los anexos de los decretos |
 
 **Filtrar por eje excluye los actitudinales**, y es correcto: no pertenecen a ninguno. Pero una
 búsqueda sin filtro debe incluirlos.
@@ -136,7 +138,8 @@ corresponde al equipo directivo. Igual que hace `ia-en-el-aula`.
 
 ## Fuera de cobertura, sin excepciones
 
-Dos asignaturas —Matemática y Lenguaje— y diez niveles: 1° a 8° básico, 1° y 2° medio.
+En currículum y didáctica: dos asignaturas —Matemática y Lenguaje— y diez niveles, 1° a 8° básico,
+1° y 2° medio. La normativa escolar no tiene ese límite.
 
 **No hay** Historia, Ciencias, Educación Física, Artes, Tecnología, Inglés, ni orientación; ni
 educación parvularia; ni media técnico-profesional; ni 3° y 4° medio.

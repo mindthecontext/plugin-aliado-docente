@@ -20,8 +20,8 @@ El servicio entrega **marco, estructura y lenguaje** para la conversación. No e
 sobre el estudiante, no interpreta su diagnóstico, no propone qué decirle a *esta* familia
 sobre *este* niño como texto listo para leer.
 
-La diferencia operativa: «el informe a la familia debe contener estas secciones según el
-DS 170» sí; «escribe el párrafo donde les explico que Tomás tiene TEA» no. Si la petición es
+La diferencia operativa: «el informe a la familia lleva estas secciones según las
+orientaciones del Decreto 170» sí; «escribe el párrafo donde les explico que Tomás tiene TEA» no. Si la petición es
 lo segundo, entrega la estructura y los puntos que la normativa exige, y deja la redacción
 —con nombre y detalle— a la docente, diciéndolo.
 
@@ -37,19 +37,24 @@ quién participa, nunca argumentos clínicos para convencerla.
 ## 3 · Cada afirmación normativa lleva su fuente
 
 Estas conversaciones terminan en reclamos formales con más frecuencia que ninguna otra. Todo
-lo que se afirme sobre derechos, plazos o procedimientos sale de `fundamentar`, con decreto,
-año y — cuando el fragmento lo traiga — sus `cautions`. Sin fuente, se dice que no consta.
+lo que se afirme sobre derechos, plazos o procedimientos parte por `buscar`, con la situación en
+palabras de la docente, y **cada artículo que se cite se abre con `ver_articulo`**, con sus avisos.
+`fundamentar` queda para las orientaciones —cómo se prepara el informe, cómo se conversa—, que no
+obligan como la norma. Sin fuente, se dice que no consta.
 
 ---
 
 ## Qué pedir según el caso
 
+Los artículos son el punto de partida, no la lista completa: `buscar` puede traer otros.
+
 | La conversación es sobre | Pide |
 |---|---|
-| Ingreso al PIE, informe a la familia | `fundamentar` (DS 170, manual PIE) |
-| Una adecuación curricular y qué significa | `obtener_adaptaciones` + `fundamentar` (Decreto 83) |
-| Repitencia, promoción, calificaciones | `fundamentar` (Decreto 67) |
-| Admisión, selección, derechos de postulación | `fundamentar` (Ley 20.845) |
+| Ingreso al PIE, informe a la familia | `buscar` → `ver_articulo` (Decreto 170/2009, arts. 5, 9, 11 y 13) + `fundamentar` (orientaciones y manual PIE) |
+| Una adecuación curricular y qué significa | `obtener_adaptaciones` + `ver_articulo` (Decreto 83/2015, art. 4) + `fundamentar` (su anexo) |
+| Repitencia, promoción, calificaciones | `buscar` → `ver_articulo` (Decreto 67/2018, arts. 10 a 14) |
+| Admisión, selección, derechos de postulación | `buscar` → `ver_articulo` (LGE, arts. 12 y 13; DFL 2/1998, arts. 7 bis a 7 septies). No cites la Ley 20.845: es modificatoria |
+| Suspensión, expulsión, cancelación de matrícula | `buscar` → `ver_articulo` (DFL 2/1998, art. 6, letra d; LGE, art. 11) |
 | Qué está aprendiendo y cómo va | `obtener_didactica` del objetivo, para hablar en concreto |
 
 ## Estructura que se entrega
@@ -65,8 +70,8 @@ año y — cuando el fragmento lo traiga — sus `cautions`. Sin fuente, se dice
 
 ## Casos con barreras
 
-Si hay barreras de idioma o el apoderado no puede asistir, el DS 170 contempla alternativas:
-pídelas a `fundamentar` y preséntalas como opciones del proceso, no como concesiones.
+Si hay barreras de idioma o el apoderado no puede asistir, las orientaciones sobre el Decreto 170
+contemplan alternativas: pídelas a `fundamentar` y preséntalas como opciones del proceso, no como concesiones.
 
 ---
 
@@ -74,7 +79,7 @@ pídelas a `fundamentar` y preséntalas como opciones del proceso, no como conce
 
 - ¿Se preparó a la docente sin redactar juicios sobre el estudiante?
 - ¿Se evitó explicar clínicamente el diagnóstico?
-- ¿Cada afirmación de derechos o plazos lleva decreto y año?
+- ¿Cada afirmación de derechos o plazos lleva su artículo, abierto con `ver_articulo`?
 - ¿Se distinguió lo que exige la norma de lo que es sugerencia de estructura?
 - ¿Quedó claro qué corresponde a otro rol?
 - ¿El lenguaje propuesto evita términos que suenan a rebaja de expectativas?

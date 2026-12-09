@@ -75,8 +75,9 @@ años separan a las más antiguas de las más nuevas, y en normativa educacional
 > primera mitad de ese rango, se dice.
 >
 > La vigencia **no se deduce de la fecha**: las Bases Curriculares son de 2012 y rigen; una
-> orientación de 2020 puede estar derogada. El corpus no declara vigencia, así que `fundamentar`
-> la reporta como no derivable. Eso se traslada a la respuesta en vez de rellenarse.
+> orientación de 2020 puede estar derogada. **Para un artículo, la vigencia la dice
+> `ver_articulo`.** Para los documentos del corpus, `fundamentar` la reporta como no derivable,
+> salvo que traiga `aviso_vigencia`. Eso se traslada a la respuesta en vez de rellenarse.
 
 ---
 
@@ -123,18 +124,21 @@ La recuperación nunca falló: el servicio devolvía el D83, el DS 170 y el manu
 respuesta correcta. Lo que falló fue la **atribución**. Y una atribución equivocada no se parece
 a un error: se parece a una respuesta excelente. Nadie audita una cita que suena bien.
 
-> Antes de escribir «art. N» o «letra x», la pregunta es una: **¿ese número está en el fragmento
-> que tengo delante?** Si el fragmento dice «la ley, en su artículo 10 a)», se cita 10 a) y se
-> dice quién lo cita. Si el número lo puso la memoria, **se cita el texto sin número**.
+> Antes de escribir «art. N» o «letra x», **ábrelo con `ver_articulo`**. Si no sabes qué artículo
+> es, parte por `buscar`. Si la norma no está ahí, la pregunta es: ¿ese número está en el fragmento
+> que tengo delante? Si el número lo puso la memoria, **se cita el texto sin número**.
+>
+> *La tabla es de antes de que existiera `ver_articulo`: «no aparece» significa que no estaba en el
+> corpus. El art. 10 a) vigente de la LGE sí menciona la libertad personal y de conciencia, y la
+> evaluación objetiva y transparente.*
 
 Y la numeración de una ley **envejece**: la letra k) del art. 3 de la LGE es hoy la l), y el
 corpus contiene las dos versiones porque contiene la ley que las cambió. Una letra tomada de un
 documento de 2018 puede estar desactualizada aunque el documento sea válido —regla 4—.
 
 `fundamentar` avisa cuando la consulta nombra una norma que el corpus no tiene **como fuente**
-—la LGE y el DS 170 son los casos frecuentes—. Ese aviso significa: *aquí no se puede comprobar
-un artículo suelto*. Los pasajes de esa norma citados dentro de otras sí se usan, **con su
-cadena declarada**: «el Decreto 83 cita el art. 10 a) de la LGE».
+—la LGE y el DS 170 son los casos frecuentes—. Ese aviso significa: *en el corpus no se puede
+comprobar un artículo suelto*; compruébalo con `ver_articulo`, que tiene las dos normas.
 
 ---
 
