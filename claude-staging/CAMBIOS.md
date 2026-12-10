@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.13.2 · 2026-12-10
+
+`ver_articulo` suma dos normas, que antes se citaban de memoria: el Código Penal, por su art. 288 bis (portar armas cortantes o punzantes en un establecimiento de enseñanza sin poder justificarlo), y la Ley 20.422 sobre inclusión social de personas con discapacidad, cuyos arts. 34 a 42 obligan a los colegios a hacer las adecuaciones que necesiten los alumnos con discapacidad. Ahora son 27 normas y 2.691 artículos, y las dos llegan con su vigencia verificada en la BCN. Se piden por su nombre («Código Penal», «Ley 20.422», «ley de discapacidad»). `buscar` encuentra solo esas partes: el 288 bis y los arts. 34 a 42. El resto del Código Penal y de la Ley 20.422 se abre con `ver_articulo`, pero no aparece en una búsqueda.
+
+- Herramientas: `buscar`, `buscar_objetivos`, `fundamentar`, `listar_cobertura`, `obtener_adaptaciones`, `obtener_criterio`, `obtener_didactica`, `obtener_secuencia`, `preparar_respuesta_docente`, `ver_articulo`, `ver_cambios`
+- Skills: `adaptar-para-la-diversidad`, `anticipar-dificultades`, `armar-un-material`, `comparar-rutas-de-datos`, `comunicar-a-familias`, `disenar-evaluacion-formativa`, `empezar-aqui`, `ensenar-a-aprender`, `evaluar-recuperacion`, `fundamentar-una-decision`, `ia-en-el-aula`, `ordenar-la-progresion`, `preparar-una-clase`
+- Datos: sin manifiesto
+
 ## v0.13.1 · 2026-12-10
 
 `fundamentar` ya no se corta en el cliente. Con los valores por defecto la respuesta pesaba entre 45 y 57 mil caracteres, y en una prueba con preguntas de docentes el cliente cortó 18 de 48 llamadas: el modelo recibía un aviso de «demasiado grande» en vez de los fragmentos. Ahora la respuesta no pasa de 40.000 caracteres. Los fragmentos que no caben llegan al final sin su texto, con `texto_omitido`, su título, su institución, su nivel de autoridad, su resumen y sus cautelas: sirven para saber que existen y qué advierten, no para citarlos. La respuesta dice cuántos se omitieron y cómo leerlos, con una consulta más acotada o un `limite` menor. Con los valores por defecto llegan enteros 3 o 4 de los 6. Qué fragmentos se recuperan y en qué orden no cambia.

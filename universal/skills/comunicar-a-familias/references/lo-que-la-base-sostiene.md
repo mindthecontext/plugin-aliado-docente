@@ -85,7 +85,7 @@ y solo después por el código declarado. Lo que hay que saber al leer una respu
 | `listar_cobertura` | estructural, siempre disponible |
 | `obtener_criterio` | 8 ámbitos curados a mano, no generados |
 | `fundamentar` | 1167 fragmentos de 37 fuentes, 1984-2025. Para respaldo pedagógico, no para el texto de una norma |
-| `buscar` | artículos de 25 normas escolares, por situación. Busca por palabras y entrega candidatos |
+| `buscar` | artículos de 27 normas escolares, por situación. Busca por palabras y entrega candidatos |
 | `ver_articulo` | texto y vigencia de esos artículos. No trae los anexos de los decretos |
 
 **Filtrar por eje excluye los actitudinales**, y es correcto: no pertenecen a ninguno. Pero una
