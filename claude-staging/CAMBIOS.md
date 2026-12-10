@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.13.3 · 2026-12-10
+
+Corrige un aviso de `buscar`. En `antes_de_concluir_que_no_esta`, la 0.13.2 decía que el saber no trae «toda norma fuera de las 25», cuando ya eran 27. Con eso, el Código Penal y la Ley 20.422, recién sumados, podían darse por ausentes. Ahora la cifra sale del registro de normas, así que no puede volver a quedar atrás. Nada más cambia.
+
+- Herramientas: `buscar`, `buscar_objetivos`, `fundamentar`, `listar_cobertura`, `obtener_adaptaciones`, `obtener_criterio`, `obtener_didactica`, `obtener_secuencia`, `preparar_respuesta_docente`, `ver_articulo`, `ver_cambios`
+- Skills: `adaptar-para-la-diversidad`, `anticipar-dificultades`, `armar-un-material`, `comparar-rutas-de-datos`, `comunicar-a-familias`, `disenar-evaluacion-formativa`, `empezar-aqui`, `ensenar-a-aprender`, `evaluar-recuperacion`, `fundamentar-una-decision`, `ia-en-el-aula`, `ordenar-la-progresion`, `preparar-una-clase`
+- Datos: sin manifiesto
+
 ## v0.13.2 · 2026-12-10
 
 `ver_articulo` suma dos normas, que antes se citaban de memoria: el Código Penal, por su art. 288 bis (portar armas cortantes o punzantes en un establecimiento de enseñanza sin poder justificarlo), y la Ley 20.422 sobre inclusión social de personas con discapacidad, cuyos arts. 34 a 42 obligan a los colegios a hacer las adecuaciones que necesiten los alumnos con discapacidad. Ahora son 27 normas y 2.691 artículos, y las dos llegan con su vigencia verificada en la BCN. Se piden por su nombre («Código Penal», «Ley 20.422», «ley de discapacidad»). `buscar` encuentra solo esas partes: el 288 bis y los arts. 34 a 42. El resto del Código Penal y de la Ley 20.422 se abre con `ver_articulo`, pero no aparece en una búsqueda.
