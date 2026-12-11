@@ -4,6 +4,14 @@
 
 Qué cambia para quien usa este saber, versión por versión. Lo que corre de verdad el servicio lo dice su herramienta `ver_cambios`; esto es la copia del paquete.
 
+## v0.14.0 · 2026-12-11
+
+`ver_articulo` trae ahora el texto que rige cuando ocurre el evento de un cambio pendiente, en `texto_diferido`. Son 79 artículos, casi todos del Estatuto Docente, la Ley 20.529, la Ley SEP y la LGE, que la Ley 21.040 cambió para los colegios que pasan a un Servicio Local de Educación Pública. Hasta ahora se citaba solo el texto anterior al traspaso, con un enlace al modificado: a un liceo ya traspasado se le podía citar, por ejemplo, que su dotación docente la fija el municipio. Ahora vienen los dos, cada uno diciendo a quién rige, y el aviso pide preguntar en qué caso está el colegio o dar los dos. El texto diferido se leyó en Ley Chile (BCN) y lleva su enlace y sus anotaciones. En los arts. 18 M, 18 N, 18 Ñ y 18 S del Estatuto el cambio espera un reglamento, no un traspaso: la respuesta dice lo que anota la BCN y no afirma cuál de los dos textos rige. `buscar` no cambia: avisa que el texto diferido está en `ver_articulo`. Siguen siendo 28 normas.
+
+- Herramientas: `buscar`, `buscar_objetivos`, `fundamentar`, `listar_cobertura`, `obtener_adaptaciones`, `obtener_criterio`, `obtener_didactica`, `obtener_secuencia`, `preparar_respuesta_docente`, `ver_articulo`, `ver_cambios`
+- Skills: `adaptar-para-la-diversidad`, `anticipar-dificultades`, `armar-un-material`, `comparar-rutas-de-datos`, `comunicar-a-familias`, `disenar-evaluacion-formativa`, `empezar-aqui`, `ensenar-a-aprender`, `evaluar-recuperacion`, `fundamentar-una-decision`, `ia-en-el-aula`, `ordenar-la-progresion`, `preparar-una-clase`
+- Datos: sin manifiesto
+
 ## v0.13.5 · 2026-12-11
 
 Corrige el texto de la 0.13.4 en `ver_cambios`: contaba una norma menos de las que entrega `listar_cobertura`, que son 28 normas. La lista ya las traía todas; solo el texto estaba mal. Nada más cambia.
